@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>入館申請利用ガイド - 訪問者管理システム</title>
+    <style>
+        body {
+            font-family: 'Yu Gothic', 'Hiragino Sans', Meiryo, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f7fafc;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #1a365d;
+            font-size: 24px;
+            border-bottom: 2px solid #2b6cb0;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        h2 {
+            color: #2b6cb0;
+            font-size: 18px;
+            margin-top: 30px;
+            border-left: 4px solid #2b6cb0;
+            padding-left: 10px;
+        }
+        p, li {
+            font-size: 14px;
+            color: #4a5568;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .intro-box {
+            background-color: #f0f4f8;
+            border-left: 4px solid #2b6cb0;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 0 4px 4px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+        th, td {
+            border: 1px solid #e2e8f0;
+            padding: 10px 14px;
+            text-align: left;
+            font-size: 14px;
+        }
+        th {
+            background-color: #2b6cb0;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f7fafc;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: #2b6cb0;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>入館申請利用ガイド</h1>
+        
+        <div class="intro-box">
+            本システムは、社内への訪問者の申請、承認、および実際の対応実績（開始・終了時間）を効率的に管理するためのシステムです。<br/>
+            このガイドでは、新規申請から承認フロー、セキュリティエリア別の持ち込み制限、実績登録までの流れを説明します。
+        </div>
+
+        <h2>1. 申請方法（新規訪問申請）</h2>
+        <p>訪問予定がある場合、以下の手順に従って新規申請を行います。</p>
+        <ul>
+            <li><strong>【申請画面への移動】</strong> メイン一覧画面（進行中一覧）の右上にある「新規訪問申請」ボタンをクリックします。</li>
+            <li><strong>【必要事項の入力】</strong> 来訪日時（開始・終了予定）、セキュリティエリア、入室先部署の部屋名、来訪者所属会社名、<br/>および来訪者情報（氏名、電話番号、交通手段）を入力します。</li>
+            <li><strong>【承認フローの開始】</strong> 入力内容を確認して保存すると申請が登録されます。</li>
+        </ul>
+
+        <h2>2. 承認方法およびステータスについて</h2>
+        <p>申請された内容に応じて、セキュリティエリアごとに以下の承認フローが適用されます。</p>
+        <ul>
+            <li><strong>エリアA（一般的な来訪者エリア）:</strong> 申請と同時に自動的に「承認済」となります。</li>
+            <li><strong>エリアB・C・D（重要エリア）:</strong> ステータスが「承認待ち」となり、各部署の承認者による確認および承認作業が<br/>必要となります。</li>
+            <li><strong>承認タスクの処理:</strong> 承認権限を持つユーザーは、メニューの「承認タスク確認」画面より対象の申請を確認し、<br/>「承認」または「却下」を実行できます。</li>
+        </ul>
+
+        <h2>3. 訪問者による持ち込み制限について</h2>
+        <p>セキュリティエリアの区分に応じた電子機器・端末の持ち込みルールは以下の通りです。</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>セキュリティエリア</th>
+                    <th>持ち込み制限ルール</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>エリアA</strong> (応接室・集会所・食堂)</td>
+                    <td>制限なし</td>
+                </tr>
+                <tr>
+                    <td><strong>エリアB</strong> (各部署 会議室)</td>
+                    <td>制限なし</td>
+                </tr>
+                <tr>
+                    <td><strong>エリアC</strong> (システム部執務室)</td>
+                    <td>訪問者のカメラ付きスマートデバイス、PCの持ち込みは、<br/><strong>事前申請</strong>とする。</td>
+                </tr>
+                <tr>
+                    <td><strong>エリアD</strong> (サーバー室・NWコントロール室)</td>
+                    <td>訪問者のカメラ付きスマートデバイス、PCの持ち込みは、<strong>不可</strong>とする。</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>4. 実績登録・対応完了および履歴管理</h2>
+        
+        <h3>実際の対応実績の登録（進行中一覧）</h3>
+        <p>ステータスが「承認済」となった申請について、実際の来訪当日に一覧画面の該当行をクリックすると、<br/>「実際の対応実績の登録」モーダルが表示されます。</p>
+        <ul>
+            <li><strong>仮登録する:</strong> 実際の開始日時を入力し、終了日時を空にしたまま「仮登録する」を選択すると、<br/>進行中一覧に「仮登録中（対応中）」として留まります。</li>
+            <li><strong>本登録（完了）する:</strong> 実際の開始日時と実際の終了日時を入力して「本登録（完了）する」を選択すると、<br/>対応が完了となり、自動的に「対応履歴確認」ページへ移動します。</li>
+        </ul>
+
+        <h3>対応履歴と修正・登録キャンセル</h3>
+        <p>「対応履歴確認」ページ（直近3ヶ月）では、実際の開始・終了実績が2段表示されます。履歴から「詳細」をクリックして<br/>
+            編集画面を開くことで、実績日時の修正や実際の終了日時を空にして保存し直すことで、<br/>「登録をキャンセルして進行中一覧へ戻す」ことが可能です。</p>
+
+        <a href="javascript:window.close();" class="back-link">&larr; このタブを閉じる</a>
+    </div>
+</body>
+</html>
